@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-20)
+## Unreleased (2026-12-22)
 
 <section class="commits">
 
@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`4cc42aa`](https://github.com/stdlib-js/stdlib/commit/4cc42aa94d815b45565042e49baad70ee90456f2) - **docs:** update Markdown equation elements _(by stdlib-bot)_
 -   [`d719808`](https://github.com/stdlib-js/stdlib/commit/d719808bd1d728982c7ad9f25878f9ac1d2517bf) - **docs:** update Markdown equation elements _(by stdlib-bot)_
 -   [`fa127d7`](https://github.com/stdlib-js/stdlib/commit/fa127d71b360c3be2f9a43dbfb24fb82c213ef7c) - **docs:** update Markdown equation SVGs _(by stdlib-bot)_
 -   [`8fe1d41`](https://github.com/stdlib-js/stdlib/commit/8fe1d41e411bde26b26bd2abaa030d3874cd8279) - **docs:** use `GenericTensor0D` in `stats/base/ndarray/stdevtk` [(#17597)](https://github.com/stdlib-js/stdlib/pull/17597) _(by Kartik)_
